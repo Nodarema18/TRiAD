@@ -1,0 +1,156 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 425a64542e5794d4a8382cec53065f2d, type: 3}
+  m_Name: TriadGameConfig
+  m_EditorClassIdentifier: Triad.Game::Triad.Game.GameConfigAsset
+  values:
+    match:
+      playersPerTeam: 4
+      teamAssignmentSeconds: 3
+      preparationSeconds: 15
+      matchSeconds: 600
+      finalMinuteSeconds: 60
+      finishedSeconds: 3
+      respawnSeconds: 12
+      teamWipeRespawnSeconds: 5
+      spawnProtectionSeconds: 4
+    combat:
+      maxHealth: 100
+      frontDamage: 50
+      ambushDamage: 100
+      attackRange: 2.3
+      attackAngle: 80
+      attackCooldown: 1.1
+      rangeTolerance: 0.4
+      assistWindowSeconds: 10
+      healthRegenDelay: 8
+      healthRegenPerSecond: 6
+    movement:
+      walkSpeed: 3.8
+      sprintSpeed: 6.2
+      crouchSpeed: 1.9
+      acceleration: 45
+      airControl: 0.35
+      jumpHeight: 1.05
+      gravity: -22
+      standingHeight: 1.8
+      crouchingHeight: 1.1
+      sprintSeconds: 5
+      staminaRecoverSeconds: 7
+      staminaRecoverDelay: 1
+      walkNoiseRadius: 7
+      sprintNoiseRadius: 14
+      crouchNoiseRadius: 1.5
+    scoring:
+      elimination: 100
+      surviveEncounter: 25
+      escapePredator: 30
+      objective: 50
+      mimicDetection: 40
+      assist: 20
+      roundSurvival: 100
+      encounterDistance: 12
+      dangerDistance: 6
+      encounterBreakSeconds: 5
+      encounterRepeatSeconds: 30
+    abilities:
+      detectorRadius: 12
+      detectorCooldown: 35
+      detectorFalsePositive: 0.2
+      decoySeconds: 8
+      decoyCooldown: 30
+      pulseRadius: 10
+      pulseRevealSeconds: 2
+      pulseCooldown: 45
+      sprintBoostSeconds: 4
+      sprintBoostMultiplier: 1.35
+      sprintBoostCooldown: 30
+      disguiseCooldown: 20
+      disguiseRange: 25
+      voiceCooldown: 6
+    disguise:
+      maxSeconds: 90
+      crisisOnsetSeconds: 30
+      crisisFullSeconds: 80
+      calmTellInterval: 16
+      crisisTellInterval: 5
+      tellSeconds: 0.6
+    ai:
+      sightRange: 22
+      sightAngle: 120
+      awarenessRadius: 2.5
+      crouchVisibility: 0.6
+      reactionSeconds: 0.35
+      senseInterval: 0.2
+      fleeDistance: 14
+      loseTargetSeconds: 5
+      escapeMemorySeconds: 4
+      recoverSeconds: 3
+      isolationRadius: 9
+      suspicionThreshold: 1
+      suspicionPerTell: 0.4
+      suspicionDecayPerSecond: 0.015
+      tellNoticeDistance: 14
+      personalities:
+      - personality: 0
+        observeSeconds: 5
+        observeDistance: 15
+        patienceSeconds: 10
+        followDistance: 8
+        needsIsolatedPrey: 1
+        prefersAmbush: 1
+        movesQuietly: 1
+        voiceInterval: 0
+      - personality: 1
+        observeSeconds: 3
+        observeDistance: 11
+        patienceSeconds: 14
+        followDistance: 2.8
+        needsIsolatedPrey: 0
+        prefersAmbush: 0
+        movesQuietly: 0
+        voiceInterval: 9
+      - personality: 2
+        observeSeconds: 1
+        observeDistance: 9
+        patienceSeconds: 2
+        followDistance: 2.5
+        needsIsolatedPrey: 0
+        prefersAmbush: 1
+        movesQuietly: 0
+        voiceInterval: 25
+      - personality: 3
+        observeSeconds: 8
+        observeDistance: 14
+        patienceSeconds: 30
+        followDistance: 5
+        needsIsolatedPrey: 1
+        prefersAmbush: 0
+        movesQuietly: 0
+        voiceInterval: 20
+      - personality: 4
+        observeSeconds: 3
+        observeDistance: 12
+        patienceSeconds: 18
+        followDistance: 3.2
+        needsIsolatedPrey: 1
+        prefersAmbush: 0
+        movesQuietly: 0
+        voiceInterval: 14
+    pacing:
+      campRadius: 5
+      campSeconds: 40
+      campNoiseRadius: 25
+      stalemateSeconds: 75
+      baseObjectives: 6
+      finalMinuteObjectives: 3
+      objectiveHoldSeconds: 3
